@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ct3xge2nbd836"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_s857x"]
+normal = Vector2(1, 0)
+
+[node name="Límit" type="StaticBody2D" unique_id=2098355827]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=74502926]
+shape = SubResource("WorldBoundaryShape2D_s857x")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bpjqu2v74h63v"]
+
+[ext_resource type="Texture2D" uid="uid://c431lwbvg6rou" path="res://icon.svg" id="1_jdg2m"]
+[ext_resource type="Script" uid="uid://c2ee06xpk7w41" path="res://personatge.gd" id="2_r0811"]
+
+[node name="Node2D" type="Node2D" unique_id=1976377053]
+
+[node name="Pare" type="Sprite2D" parent="." unique_id=1014854693]
+position = Vector2(541, 348)
+texture = ExtResource("1_jdg2m")
+script = ExtResource("2_r0811")
+velocitat_angular = 25.0
+
+[node name="Fill" type="Sprite2D" parent="Pare" unique_id=1268514475]
+position = Vector2(62, 62)
+scale = Vector2(0.3359375, 0.3359375)
+texture = ExtResource("1_jdg2m")

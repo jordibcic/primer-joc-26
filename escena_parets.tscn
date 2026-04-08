@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://ckb6p2r4202p1"]
+
+[ext_resource type="PackedScene" uid="uid://dgewxnsu7owws" path="res://jugador.tscn" id="1_s857x"]
+[ext_resource type="PackedScene" uid="uid://4p5yeho5u70v" path="res://paret.tscn" id="2_bioyr"]
+[ext_resource type="PackedScene" uid="uid://ct3xge2nbd836" path="res://límit.tscn" id="3_bioyr"]
+[ext_resource type="PackedScene" uid="uid://sevhcvdybmnp" path="res://Detector.tscn" id="4_2qm2q"]
+[ext_resource type="Script" uid="uid://bm0ivipe631k0" path="res://label.gd" id="5_skgao"]
+
+[node name="Escena parets" type="Node2D" unique_id=20429296]
+
+[node name="Area2D" parent="." unique_id=1325550909 instance=ExtResource("4_2qm2q")]
+position = Vector2(192, 426)
+
+[node name="Jugador" parent="." unique_id=27724805 instance=ExtResource("1_s857x")]
+position = Vector2(105, 113)
+
+[node name="Paret" parent="." unique_id=1428746783 instance=ExtResource("2_bioyr")]
+position = Vector2(721, 226)
+
+[node name="Paret2" parent="." unique_id=2054114587 instance=ExtResource("2_bioyr")]
+position = Vector2(416, 497)
+
+[node name="Paret3" parent="." unique_id=1488024375 instance=ExtResource("2_bioyr")]
+position = Vector2(289, 164)
+
+[node name="Límit" parent="." unique_id=2098355827 instance=ExtResource("3_bioyr")]
+
+[node name="Límit2" parent="." unique_id=289824714 instance=ExtResource("3_bioyr")]
+rotation = 1.5707964
+
+[node name="Límit3" parent="." unique_id=1047470902 instance=ExtResource("3_bioyr")]
+position = Vector2(1152, 0)
+rotation = 3.1415927
+
+[node name="Label" type="Label" parent="." unique_id=180057907]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 489.0
+offset_top = 2.0
+offset_right = 529.0
+offset_bottom = 25.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+text = "0"
+script = ExtResource("5_skgao")
